@@ -1,0 +1,16 @@
+1. START.
+2. Set Plan 1 price to ₹199, validity to 28 days and data to 2 GB per day.
+3. Set Plan 2 price to ₹249, validity to 28 days and data to 3 GB per day.
+4. Set Plan 3 price to ₹399, validity to 56 days and data to 5 GB per day.
+5. Input the user's daily data need.
+6. Input the number of days needed.
+7. Set Cheapest Plan = NONE.
+8. IF Plan 1 fits the user's needs, set Plan 1 as the cheapest plan.
+9. ELSE continue to check Plan 2.
+10. IF Plan 2 fits the user's needs AND costs less than the cheapest plan, select Plan 2.
+11. ELSE keep the current cheapest plan.
+12. IF Plan 3 fits the user's needs AND costs less than the cheapest plan, select Plan 3.
+13. ELSE keep the current cheapest plan.
+14. IF a suitable plan is found, display the cheapest plan and its price.
+15. ELSE display "No plan fits your requirements".
+16. END.
