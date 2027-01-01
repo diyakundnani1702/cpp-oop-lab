@@ -1,0 +1,29 @@
+===== OBJECT LIFECYCLE =====
+
+Before Outer Block
+
+Inside Outer Block
+
+Before Inner Block
+
+Inside Inner Block
+Flat closed: 103
+Flat closed: 102
+
+After Inner Block
+Flat closed: 101
+
+After Outer Block
+
+===== CALLING RECEIPT =====
+Copy constructor called
+
+===== FLAT RECEIPT =====
+Flat No.: 104
+Owner: Gunjan (copy)
+Due: Rs.2500
+========================
+Flat closed: 104
+
+===== END OF PROGRAM =====
+Flat closed: 104

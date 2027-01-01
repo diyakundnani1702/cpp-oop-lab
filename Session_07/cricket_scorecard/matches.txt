@@ -1,0 +1,6 @@
+Lions 182 Sharks 175
+Tigers 145 Eagles 150
+Wolves 200 Falcons 190
+Panthers 165 Bulls 165
+Dragons 210 Hawks 198
+Kings 175 Riders 180

@@ -1,0 +1,19 @@
+===== FUNCTION OVERLOADING =====
+Normal Bill: Rs.4000
+Discount Bill: Rs.3600
+GST Bill: Rs.4032
+
+===== RUNTIME POLYMORPHISM =====
+Room Tariff: Rs.1000
+Standard Tariff: Rs.1700
+Deluxe Tariff: Rs.3000
+Suite Tariff: Rs.4500
+
+===== DAILY ROOM INCOME =====
+Room 1 Tariff: Rs.1700
+Room 2 Tariff: Rs.1500
+Room 3 Tariff: Rs.3000
+Room 4 Tariff: Rs.2800
+Room 5 Tariff: Rs.4500
+Room 6 Tariff: Rs.4000
+Total Daily Income: Rs.17500
