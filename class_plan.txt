@@ -1,0 +1,43 @@
+FLAT CLASS PLAN
+Session 1: Procedural vs Object Thinking
+
+1. CLASS NAME
+Flat
+
+2. DATA MEMBERS
+
+int flatNo;       // Stores flat number
+char owner[30];   // Stores owner name
+int due;          // Stores maintenance due
+
+3. MEMBER FUNCTIONS
+
+void show();                  // Displays flat details
+void pay_due(int amount);     // Reduces maintenance due
+void apply_discount(int amount); // Applies discount safely
+
+4. CONVERSION FROM C TO C++
+
+Global Arrays:
+
+flat_no[5]  → int flatNo
+owner[5][30] → char owner[30]
+due[5]      → int due
+
+Global Functions:
+
+show_all() → show()
+pay_due(int index, int amount) → pay_due(int amount)
+bad_discount() → apply_discount(int amount)
+main() → main() remains the program entry point and creates Flat objects.
+
+5. OOP BENEFITS
+
+1. Data and functions are grouped inside a class.
+2. Private data members protect the data.
+3. Each Flat object manages its own information.
+4. Encapsulation makes the program easier to manage.
+
+CONCLUSION:
+
+Procedural programming keeps data and functions separate, whereas Object-Oriented Programming combines data and functions inside objects using classes.
